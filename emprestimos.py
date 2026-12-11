@@ -1,24 +1,18 @@
 # CONTROLE DE EMPRÉSTIMOS EM FAMÍLIA
 #
 # Regras de código do enunciado:
-# 1. Roda no terminal, em Python 3, só com o que foi visto, sem bibliotecas externas.
-# 2. Menu em laço, que repete até o usuário escolher sair.
-# 3. Pelo menos três funcionalidades.
-# 4. Decisões com regras do problema real.
-# 5. Pelo menos uma lista e um dicionário.
-# 6. Validar entradas (opção inexistente, negativo, vazio) e pedir de novo.
-# 7. Nomes claros e comentários nos trechos menos óbvios.
-# 8. Apenas dados fictícios.
+# 1. Roda no terminal, em Python 3. 
+# 2. Menu em laço, que repete até o usuário sair.
 
-# Limites do programa. O de juros é um exemplo: confirme o limite legal atual.
-JUROS_MAXIMO = 1.0        # % ao mês
+# Limites do programa.
+JUROS_MAXIMO = 12.0        # % ao mês
 VALOR_MAXIMO = 100000.0
 MESES_MAXIMO = 60
 
-emprestimos = []          # lista em que cada empréstimo é um dicionário
+emprestimos = []          # lista 
 
 while True:
-    print("\n=== EMPRÉSTIMOS ===")
+    print("\n EMPRÉSTIMOS ")
     print("1 - Cadastrar empréstimo")
     print("2 - Listar empréstimos")
     print("3 - Registrar pagamento")
@@ -27,7 +21,7 @@ while True:
     opcao = input("Opção: ").strip()
 
     if opcao == "1":
-        nome = input("Nome (fictício): ").strip()
+        nome = input("Nome: ").strip()
         while nome == "":
             nome = input("O nome não pode ficar vazio: ").strip()
 
